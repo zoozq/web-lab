@@ -1,0 +1,120 @@
+*,
+*:before,
+*:after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    /* Фоновое изображение вместо сплошного синего цвета */
+    background: linear-gradient(rgba(17, 24, 39, 0.55), rgba(17, 24, 39, 0.55)),
+                url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 40%;
+    min-width: 450px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    min-height: 100px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+#newtask {
+    position: relative;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Увеличенная ширина поля ввода за счет компактной кнопки с SVG */
+#newtask input {
+    width: 85%;
+    height: 45px;
+    padding: 12px 15px;
+    color: #1f2937;
+    font-weight: 500;
+    border-radius: 8px;
+    font-size: 15px;
+    border: 2px solid #cbd5e1;
+    transition: border-color 0.2s;
+}
+
+#newtask input:focus {
+    outline: none;
+    border-color: #0d9488;
+}
+
+/* Компактная кнопка добавления с SVG */
+#newtask button {
+    width: 50px;
+    height: 45px;
+    background-color: #0d9488;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    outline: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+#newtask button:hover {
+    background-color: #0f766e;
+}
+
+#tasks {
+    border-radius: 0 0 12px 12px;
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+    padding: 10px 20px 25px;
+}
+
+.task {
+    border-radius: 8px;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    height: 50px;
+    margin-bottom: 10px;
+    padding: 5px 12px;
+    display: flex;
+}
+
+.task span {
+    font-size: 15px;
+    font-weight: 500;
+    color: #334155;
+}
+
+/* Кнопка удаления с SVG-иконкой корзины */
+.task button {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    height: 36px;
+    width: 36px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.task button:hover {
+    background-color: #dc2626;
+}
